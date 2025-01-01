@@ -7,6 +7,6 @@ maven坐标
 <dependency>
     <groupId>io.github.wycst</groupId>
     <artifactId>wast</artifactId>
-    <version>0.0.18</version>
+    <version>0.0.21</version>
 </dependency>
 ```
